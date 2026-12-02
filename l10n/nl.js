@@ -28,6 +28,7 @@ OC.L10N.register(
     "Failed to get Mastodon notifications" : "Kon Mastodon meldingen niet ophalen",
     "{name} is following you" : "{name} volgt je",
     "{name} wants to follow you" : "{name} wil je volgen",
+    "Connect to {url}" : "Verbinden met {url}",
     "No Mastodon home toots!" : "Geen Mastodon home toots!",
     "Failed to get Mastodon home timeline" : "Kon de Mastodon home tijdlijn niet ophalen.",
     "No text content" : "Geen tekst-inhoud",
