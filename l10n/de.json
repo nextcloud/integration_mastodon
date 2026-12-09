@@ -23,7 +23,7 @@
     "Mastodon administrator options saved" : "Mastodon-Administrationseinstellungen gespeichert",
     "Failed to save Mastodon administrator options" : "Mastodon-Administrationseinstellungen konnten nicht gespeichert werden",
     "Default Mastodon instance address" : "Standard-Adresse der Mastodon-Instanz",
-    "Use a pop-up to authenticate" : "Pop-up zur Authentifizierung verwenden",
+    "Use a pop-up to authenticate" : "Pop-Up zur Authentifizierung verwenden",
     "Successfully connected to Mastodon!" : "Erfolgreich mit Mastodon verbunden!",
     "Mastodon OAuth access token could not be obtained:" : "Mastodon OAuth-Zugriffstoken konnte nicht abgerufen werden:",
     "Mastodon options saved" : "Mastodon-Einstellungen gespeichert",
