@@ -12,6 +12,16 @@ The account configuration happens in the "Connected accounts" user settings sect
 
 A link to the "Connected accounts" user settings section will be displayed in the widget for users who didn't configure a Mastodon account.
 
+## Audit log
+
+With the `admin_audit` app enabled, the following actions are written to the audit log. Tokens and secrets are never logged.
+
+| Operation | Logged when |
+| --- | --- |
+| `integration_mastodon.account.connected` | A user connected their Mastodon account. The Mastodon instance URL is logged. |
+| `integration_mastodon.account.disconnected` | A user disconnected their Mastodon account. |
+| `integration_mastodon.admin_config.updated` | An admin changed the sensitive Mastodon integration settings. Only the names of the changed settings are logged. |
+
 ## 🛠️ State of maintenance
 
 While there are some things that could be done to further improve this app, the app is currently maintained with **limited effort**. This means:
