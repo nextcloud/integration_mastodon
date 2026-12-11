@@ -49,6 +49,7 @@
     "Reblog from {name}" : "إعادة النشر من {name}",
     "No text content" : "لا يوجد محتوى نصي",
     "I shared a file with you" : "لقد شاركتُ ملفاً معك",
+    "Share via Mastodon" : "المشاركة عبر Mastodon",
     "Failed to create Mastodon OAuth app" : "فشل إنشاء تطبيق المصادقة Mastodon OAuth",
     "Cancel" : "Cancel",
     "Connect" : "اتصال"
