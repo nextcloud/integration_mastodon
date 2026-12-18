@@ -13,6 +13,7 @@
 namespace OCA\Mastodon\Controller;
 
 use OCA\Mastodon\AppInfo\Application;
+use OCA\Mastodon\AuditLog\AuditLogger;
 use OCA\Mastodon\AuditLog\Operation;
 use OCA\Mastodon\Service\MastodonAPIService;
 use OCP\AppFramework\Controller;
@@ -25,7 +26,6 @@ use OCP\AppFramework\Http\RedirectResponse;
 use OCP\AppFramework\Http\TemplateResponse;
 use OCP\AppFramework\Services\IAppConfig;
 use OCP\AppFramework\Services\IInitialState;
-use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IConfig;
 use OCP\IL10N;
 use OCP\IRequest;
@@ -47,7 +47,7 @@ class ConfigController extends Controller {
 		private LoggerInterface $logger,
 		private ICrypto $crypto,
 		private MastodonAPIService $mastodonAPIService,
-		private IEventDispatcher $eventDispatcher,
+		private AuditLogger $auditLogger,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -93,7 +93,7 @@ class ConfigController extends Controller {
 			$this->config->deleteUserValue($this->userId, Application::APP_ID, 'client_secret');
 			$this->config->deleteUserValue($this->userId, Application::APP_ID, 'instance_image_hostname');
 			$this->config->deleteUserValue($this->userId, Application::APP_ID, 'instance_contact_image_hostname');
-			$this->eventDispatcher->dispatchTyped(Operation::AccountDisconnected->event('Mastodon account of user %s was disconnected', ['userId' => $this->userId]));
+			$this->auditLogger->log(Operation::AccountDisconnected, 'Mastodon account of user %s was disconnected', ['userId' => $this->userId]);
 		}
 
 		return new DataResponse([]);
@@ -127,7 +127,9 @@ class ConfigController extends Controller {
 			$this->appConfig->setAppValueString($key, $value, lazy: true);
 		}
 		if ($values !== []) {
-			$this->eventDispatcher->dispatchTyped(Operation::AdminConfigUpdated->event('Mastodon integration admin settings %s were changed', ['changedKeys' => implode(', ', array_keys($values))]));
+			$this->auditLogger->log(Operation::AdminConfigUpdated, 'Mastodon integration admin settings %s were changed',
+				['changedKeys' => implode(', ', array_keys($values))]
+			);
 		}
 		return new DataResponse('');
 	}
@@ -189,7 +191,10 @@ class ConfigController extends Controller {
 						$this->config->setUserValue($this->userId, Application::APP_ID, 'instance_contact_image_hostname', $instanceContactImageHostname);
 					}
 				}
-				$this->eventDispatcher->dispatchTyped(Operation::AccountConnected->event('User %s connected Mastodon account on %s', ['userId' => $this->userId, 'url' => $mastodonUrl]));
+				$this->auditLogger->log(Operation::AccountConnected, 'User %s connected Mastodon account on %s', [
+					'userId' => $this->userId,
+					'url' => $mastodonUrl
+				]);
 
 				$usePopup = $this->appConfig->getAppValueString('use_popup', '0', lazy: true) === '1';
 				if ($usePopup) {

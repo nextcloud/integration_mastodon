@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Changed
 - updated dependencies [#188](https://github.com/nextcloud/integration_mastodon/pull/188) @janepie
-- excluded venodr-bin from builds [#188](https://github.com/nextcloud/integration_mastodon/pull/188) @janepie
+- excluded vendor-bin from builds [#188](https://github.com/nextcloud/integration_mastodon/pull/188) @janepie
 
 ## 5.1.0 - 2026-04-16
 
