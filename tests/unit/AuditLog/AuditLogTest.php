@@ -51,7 +51,7 @@ class AuditLogTest extends TestCase {
 	}
 
 	public function testNullParameterBecomesEmptyString(): void {
-		$this->expectAuditEvent('integration_mastodon.account.connected', 'User %s connected Mastodon account on', ['userId' => '']);
+		$this->expectAuditEvent('integration_mastodon.account.connected', 'User %s connected Mastodon account', ['userId' => '']);
 
 		$this->auditLogger->log(Operation::AccountConnected, 'User %s connected Mastodon account',
 			['userId' => null]);
