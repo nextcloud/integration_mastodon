@@ -53,6 +53,9 @@ OC.L10N.register(
     "I shared a file with you" : "لقد شاركتُ ملفاً معك",
     "Share via Mastodon" : "المشاركة عبر Mastodon",
     "Failed to create Mastodon OAuth app" : "فشل إنشاء تطبيق المصادقة Mastodon OAuth",
+    "You need to connect before using the Mastodon integration." : "يجب عليك الاتصال قبل استخدام تكامل Mastodon.",
+    "You can choose another Mastodon server in the \"Connected accounts\" section of your personal settings." : "يمكنك اختيار خادم Mastodon آخر في قسم \"حسابات مترابطة\" في إعداداتك الشخصية.",
+    "Do you want to connect to {mastodonUrl}?" : "هل تريد الاتصال بـ {mastodonUrl}؟",
     "Cancel" : "Cancel",
     "Connect" : "اتصال"
 },
