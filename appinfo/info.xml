@@ -4,8 +4,8 @@
 	<name>Mastodon integration</name>
 	<summary>Integration of Mastodon self-hosted social networking service</summary>
 	<description><![CDATA[Mastodon integration provides dashboard widgets displaying your important notifications and your home timeline. You can also post a public sharing link on your Mastodon profile.]]></description>
-	<version>5.2.0</version>
-	<licence>agpl</licence>
+	<version>5.3.0</version>
+	<licence>AGPL-3.0-or-later</licence>
 	<author>Julien Veyssier</author>
 	<namespace>Mastodon</namespace>
 	<documentation>
@@ -17,7 +17,7 @@
 	<bugs>https://github.com/nextcloud/integration_mastodon/issues</bugs>
 	<screenshot>https://github.com/nextcloud/integration_mastodon/raw/main/img/screenshot1.jpg</screenshot>
 	<dependencies>
-		<nextcloud min-version="33" max-version="35"/>
+		<nextcloud min-version="33" max-version="36"/>
 	</dependencies>
 	<settings>
 		<admin>OCA\Mastodon\Settings\Admin</admin>

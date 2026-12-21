@@ -6,6 +6,19 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## 5.3.0 - 2026-12-21
+
+### Added
+- Support for NC36 [#235](https://github.com/nextcloud/integration_mastodon/pull/235) @janepie
+- audit logging [#234](https://github.com/nextcloud/integration_mastodon/pull/234) @AndyScherzinger
+
+### Changed
+- updated dependencies [#235](https://github.com/nextcloud/integration_mastodon/pull/235) @janepie
+
+### Fixed
+- Use initial state for mastodon url instead of api route [#203](https://github.com/nextcloud/integration_mastodon/pull/203) @lukasdotcom
+
+
 ## 5.2.0 - 2026-07-29
 
 ### Added
