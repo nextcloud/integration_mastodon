@@ -51,6 +51,7 @@ OC.L10N.register(
     "No text content" : "Ez dago testu edukirik",
     "I shared a file with you" : "Zurekin partekatu dut fitxategi bat",
     "Failed to create Mastodon OAuth app" : "Ezin izan da Mastodon OAuth aplikazioa sortu",
+    "Do you want to connect to {mastodonUrl}?" : "{mastodonUrl} helbidera konektatu nahi duzu?",
     "Cancel" : "Cancel",
     "Connect" : "Konektatu"
 },
