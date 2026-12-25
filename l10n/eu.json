@@ -19,6 +19,7 @@
     "Connected accounts" : "Konektaturiko kontuak",
     "Mastodon integration" : "Mastodon integrazioa",
     "Integration of Mastodon self-hosted social networking service" : "Mastodon norberak-ostatatutako sare sozialen zerbitzuaren integrazioa",
+    "Mastodon integration provides dashboard widgets displaying your important notifications and your home timeline. You can also post a public sharing link on your Mastodon profile." : "Mastodon integrazioak zure jakinarazpen garrantzitsuak eta zure hasierako denbora-lerroa erakusten dituzten panel-trepetak eskaintzen ditu. Partekatze-esteka publiko bat ere argitara dezakezu zure Mastodon profilean.",
     "Mastodon administrator options saved" : "Mastodon administratzaile aukerak ondo gorde dira",
     "Failed to save Mastodon administrator options" : "Mastodon administratzaile aukerak gordetzeak huts egin du",
     "Default Mastodon instance address" : "Mastodon instantzia helbide lehenetsia",
@@ -48,7 +49,10 @@
     "Reblog from {name}" : "{name}-ek bigloteatuta",
     "No text content" : "Ez dago testu edukirik",
     "I shared a file with you" : "Zurekin partekatu dut fitxategi bat",
+    "Share via Mastodon" : "Partekatu Mastodon bidez",
     "Failed to create Mastodon OAuth app" : "Ezin izan da Mastodon OAuth aplikazioa sortu",
+    "You need to connect before using the Mastodon integration." : "Konektatu egin behar duzu Mastodon integrazioa erabili aurretik.",
+    "You can choose another Mastodon server in the \"Connected accounts\" section of your personal settings." : "Beste Mastodon zerbitzari bat aukera dezakezu zure ezarpen pertsonaletako \"Konektatutako kontuak\" atalean.",
     "Do you want to connect to {mastodonUrl}?" : "{mastodonUrl} helbidera konektatu nahi duzu?",
     "Cancel" : "Cancel",
     "Connect" : "Konektatu"
