@@ -18,7 +18,7 @@
     "OAuth access token refused" : "S'ha rebutjat el testimoni d'accés oAuth",
     "Connected accounts" : "Comptes connectats",
     "Mastodon integration" : "Integració amb el Mastodon",
-    "Integration of Mastodon self-hosted social networking service" : "Integració del servei de xarxa social autohostatjada Mastodon",
+    "Integration of Mastodon self-hosted social networking service" : "Integració de Mastodon, un servei de xarxa social autoallotjat",
     "Mastodon integration provides dashboard widgets displaying your important notifications and your home timeline. You can also post a public sharing link on your Mastodon profile." : "La integració amb el Mastodon proporciona ginys del tauler que mostren les vostres notificacions importants i la vostra línia temporal d'inici. També podeu publicar un enllaç de compartició públic al vostre perfil del Mastodon.",
     "Mastodon administrator options saved" : "S'han desat les opcions d'administrador del Mastodon",
     "Failed to save Mastodon administrator options" : "No s'han pogut desar les opcions d'administrador del Mastodon",

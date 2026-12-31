@@ -14,7 +14,7 @@
     "Used %1$s times by %2$s accounts" : "ใช้ %1$s ครั้งโดย %2$s บัญชี",
     "Reblog from %1$s" : "รีบล็อกจาก %1$s",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "OAuth access token refused" : "โทเค็นการเข้าถึง OAuth ถูกปฏิเสธ",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "Mastodon integration" : "การผสานรวม Mastodon",

@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Mastodon" : "Mastodon",
     "Error getting OAuth access token" : "Det gick inte att hämta åtkomsttoken för OAuth",
-    "Error during OAuth exchanges" : "Fel vid OAuth-utbytena",
+    "Error during OAuth exchanges" : "Fel vid utbytet av OAuth-token",
     "Mastodon home timeline" : "Mastodons huvudflöde",
     "Mastodon notifications" : "Mastodon-aviseringar",
     "Mastodon people, toots and hashtags" : "Mastodon-användare, inlägg och hashtaggar",
